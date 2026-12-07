@@ -9,6 +9,5 @@ A static, single-file English resume site for GitHub Pages.
 4. Visit `https://<your-github-username>.github.io` after about one minute.
 
 ## Customize
-- **Photo:** replace `<div class="avatar">CD</div>` with `<img class="avatar" src="photo.jpg" alt="Clooney Duan">` and upload `photo.jpg`.
-- **Phone:** the number is commented out in the sidebar. Uncomment it if you want it shown publicly.
+- **Photo:** replace `avatar.jpg` (a square image, about 480×480 px).
 - **LinkedIn and other links:** add an `<li>` in the sidebar list.
